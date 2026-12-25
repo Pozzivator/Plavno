@@ -1,6 +1,8 @@
 # Plavno 2.5.1 — сборка Plavno.exe на Windows:   python build_win.py
 # Нужен Python 3.8+. Zig 0.13.0 (как в build.sh) ставится из PyPI (пакет ziglang), если его ещё нет.
 import glob, os, subprocess, sys
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 try:
     import ziglang  # noqa: F401
