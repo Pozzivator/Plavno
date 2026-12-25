@@ -1,0 +1,39 @@
+# Build artifacts (Windows / Zig)
+*.exe
+*.lib
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+plavno-zig/
+plavno-zig-global/
+build/
+dist/
+out/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local settings, caches, tokens, and logs
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+local_config.*
+settings.json
+cookies.txt
+
+# Editor / OS junk
+.vscode/
+.idea/
+.vs/
+*.user
+Thumbs.db
+Desktop.ini
+.DS_Store

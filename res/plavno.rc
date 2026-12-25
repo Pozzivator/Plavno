@@ -1,0 +1,25 @@
+#include <windows.h>
+1 ICON "plavno.ico"
+1 24 "plavno.manifest"
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 2,6,2,0
+PRODUCTVERSION 2,6,2,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "041904B0"
+    BEGIN
+      VALUE "FileDescription", "Plavno"
+      VALUE "ProductName", "Plavno"
+      VALUE "FileVersion", "2.6.2-test"
+      VALUE "ProductVersion", "2.6.2-test"
+      VALUE "OriginalFilename", "Plavno.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x419, 1200
+  END
+END

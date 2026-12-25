@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Плавно
+Name[en]=Plavno
+Comment=Музыкальный плеер
+Comment[en]=Music player
+Exec=plavno
+Icon=plavno
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+StartupWMClass=plavno
+StartupNotify=true
